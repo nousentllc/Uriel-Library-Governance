@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "ledgers": {
+    "claim_ledger.jsonl": {
+      "record_count": 2,
+      "materialized": true,
+      "create_on_first_record": false
+    },
+    "event_ledger.jsonl": {
+      "record_count": 1,
+      "materialized": true,
+      "create_on_first_record": false
+    },
+    "conflict_ledger.jsonl": {
+      "record_count": 0,
+      "materialized": false,
+      "create_on_first_record": true,
+      "schema": "../schemas/conflict.schema.json",
+      "reason": "Avoid zero-byte-file rejection during upload."
+    }
+  }
+}

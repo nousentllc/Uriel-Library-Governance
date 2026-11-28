@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uri://schemas/ledger_state.schema.json",
+  "title": "Ledger State",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "ledgers"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "ledgers": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "record_count",
+          "materialized",
+          "create_on_first_record"
+        ],
+        "properties": {
+          "record_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "materialized": {
+            "type": "boolean"
+          },
+          "create_on_first_record": {
+            "type": "boolean"
+          },
+          "schema": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

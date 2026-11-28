@@ -1,0 +1,1 @@
+{"event_id":"EVT-0001","event_type":"public_template_initialization","timestamp":"2026-08-31","actor":"package_builder","object_id":"Uriel_Library_Governance_v0.1.1","before":null,"after":{"version":"0.1.1","template_sources":3,"template_claims":2},"evidence":[],"reason":"Initialize sanitized public template."}

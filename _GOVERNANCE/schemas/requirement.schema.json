@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uri://schemas/requirement.schema.json",
+  "title": "Query Requirement",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "requirement_id",
+    "proposition",
+    "criticality",
+    "status"
+  ],
+  "properties": {
+    "requirement_id": {
+      "type": "string"
+    },
+    "proposition": {
+      "type": "string"
+    },
+    "criticality": {
+      "enum": [
+        "critical",
+        "supporting",
+        "optional"
+      ]
+    },
+    "status": {
+      "enum": [
+        "unresolved",
+        "partial",
+        "inferred",
+        "satisfied",
+        "impossible",
+        "user_needed",
+        "irrelevant"
+      ]
+    },
+    "admissible_source_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "temporal_constraint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "domain_constraint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "satisfied_by": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "residual_criticality": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

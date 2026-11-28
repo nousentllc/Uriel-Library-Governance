@@ -1,0 +1,5 @@
+Public Supplement Data License
+
+Copyright (c) 2026 Justin Candler / Nous Enterprises LLC.
+
+The author-owned public prompts, normalized transcripts, adjudication records, and metadata in the sanitized reproducibility supplement are licensed under CC BY 4.0, except where a file states otherwise. Third-party source material, interface elements, and cited content are not relicensed. The private archival bundle is retained for research integrity and is not the default public dataset.

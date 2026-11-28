@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uri://schemas/query_trace.schema.json",
+  "title": "Query Governance Trace",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "trace_id",
+    "query",
+    "domain_routes",
+    "risk_tier",
+    "requirements",
+    "decision"
+  ],
+  "properties": {
+    "trace_id": {
+      "type": "string"
+    },
+    "query": {
+      "type": "string"
+    },
+    "domain_routes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_tier": {
+      "enum": [
+        "low",
+        "moderate",
+        "high",
+        "critical"
+      ]
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "$ref": "requirement.schema.json"
+      }
+    },
+    "retrieved_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "admitted_evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "conflict_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "decision": {
+      "enum": [
+        "answer",
+        "caveat",
+        "ask",
+        "abstain",
+        "retrieve_more"
+      ]
+    },
+    "decision_reason": {
+      "type": "string"
+    },
+    "external_verification_performed": {
+      "type": "boolean"
+    }
+  }
+}

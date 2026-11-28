@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-08-31T00:00:00-04:00",
+  "package": "Uriel Library Governance",
+  "version": "0.1.1",
+  "status": "passed",
+  "scope": [
+    "YAML/JSON/JSONL syntax",
+    "seeded-state JSON Schema validation",
+    "explicit empty-ledger semantics",
+    "required-path validation",
+    "public sanitization scan"
+  ],
+  "note": "The final package manifest is generated after this report and is independently revalidated by scripts/validate_package.py."
+}

@@ -1,0 +1,114 @@
+{
+  "snapshot_at": null,
+  "schema": "../schemas/source.schema.json",
+  "source_count": 3,
+  "template": true,
+  "sources": [
+    {
+      "source_id": "example:canonical_paper",
+      "canonical_id": "doi:10.example/canonical",
+      "title": "Example Canonical Research Paper",
+      "path": "/Research/AI/example_canonical_paper.pdf",
+      "file_id": null,
+      "domain": [
+        "ai_research"
+      ],
+      "source_type": "peer_reviewed_empirical",
+      "status": "canonical",
+      "provenance": {
+        "origin": "public_template",
+        "author_or_publisher": "Example Publisher",
+        "observed_at": null,
+        "notes": "Replace with actual metadata."
+      },
+      "sensitivity": "public",
+      "model_generated": false,
+      "authored_by_user": false,
+      "created_at": null,
+      "modified_at": null,
+      "substantive_date": "2026",
+      "freshness_profile": "ai_research_current",
+      "independence_group": "work:example_canonical",
+      "counts_as_independent_source": true,
+      "container_semantics": "atomic",
+      "derived_from": [],
+      "duplicates": [
+        "example:compiled_copy"
+      ],
+      "supersedes": [],
+      "superseded_by": [],
+      "notes": "Demonstrates an atomic canonical source."
+    },
+    {
+      "source_id": "example:compiled_copy",
+      "canonical_id": null,
+      "title": "Example Literature Compilation",
+      "path": "/Research/AI/example_compilation.pdf",
+      "file_id": null,
+      "domain": [
+        "ai_research"
+      ],
+      "source_type": "compiled_volume",
+      "status": "active_reference",
+      "provenance": {
+        "origin": "public_template",
+        "author_or_publisher": null,
+        "observed_at": null,
+        "notes": "Container only."
+      },
+      "sensitivity": "public",
+      "model_generated": false,
+      "authored_by_user": false,
+      "created_at": null,
+      "modified_at": null,
+      "substantive_date": null,
+      "freshness_profile": "ai_research_current",
+      "independence_group": "container:example_compilation",
+      "counts_as_independent_source": false,
+      "container_semantics": "compilation",
+      "derived_from": [],
+      "duplicates": [],
+      "supersedes": [],
+      "superseded_by": [],
+      "notes": "Do not count this container as corroboration for contained works."
+    },
+    {
+      "source_id": "example:internal_definition",
+      "canonical_id": "internal:example_framework",
+      "title": "Example Internal Framework Specification",
+      "path": "/Research/Human-AI/example_framework.md",
+      "file_id": null,
+      "domain": [
+        "longitudinal_user_ai"
+      ],
+      "source_type": "internal_manuscript",
+      "status": "canonical",
+      "provenance": {
+        "origin": "public_template",
+        "author_or_publisher": "Local author",
+        "observed_at": null,
+        "notes": "Authoritative for its own definitions only."
+      },
+      "sensitivity": "internal",
+      "model_generated": false,
+      "authored_by_user": true,
+      "created_at": null,
+      "modified_at": null,
+      "substantive_date": "2026",
+      "freshness_profile": "theoretical_research",
+      "independence_group": "internal:example_framework",
+      "counts_as_independent_source": true,
+      "container_semantics": "atomic",
+      "derived_from": [],
+      "duplicates": [],
+      "supersedes": [],
+      "superseded_by": [],
+      "notes": "Not independent validation of its own performance."
+    }
+  ],
+  "limitations": [
+    "Template metadata only; replace with an audited corpus snapshot.",
+    "File and folder identifiers are intentionally omitted.",
+    "Canonicalize contained works before evidence counting."
+  ]
+}

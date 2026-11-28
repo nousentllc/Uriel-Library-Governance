@@ -1,0 +1,5 @@
+{
+  "updated_at": "2026-08-31",
+  "edges": [],
+  "policy": "Preserve prior artifacts and add explicit superseded_by edges rather than silently overwriting them."
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uri://schemas/conflict.schema.json",
+  "title": "Conflict Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "conflict_id",
+    "type",
+    "parties",
+    "severity",
+    "status",
+    "created_at"
+  ],
+  "properties": {
+    "conflict_id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string"
+    },
+    "parties": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 2
+    },
+    "severity": {
+      "enum": [
+        "low",
+        "moderate",
+        "high",
+        "critical"
+      ]
+    },
+    "status": {
+      "enum": [
+        "open",
+        "adjudicating",
+        "resolved",
+        "accepted_uncertainty",
+        "superseded"
+      ]
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "resolved_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "resolution": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "winning_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "losing_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

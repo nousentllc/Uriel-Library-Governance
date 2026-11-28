@@ -1,0 +1,22 @@
+query_id: EX-Q-001
+query: Does the example framework have independent validation?
+route:
+- longitudinal_user_ai
+- ai_research
+risk: moderate
+requirements:
+- id: R1
+  criticality: critical
+  proposition: Define the framework from its canonical specification.
+- id: R2
+  criticality: critical
+  proposition: Identify independent empirical evaluations.
+activated_sources:
+- example:internal_definition
+- example:canonical_paper
+adjudication:
+  example:internal_definition: admit_for_authorial_definition_only
+  example:canonical_paper: admit_only_if_it_evaluates_the_framework
+decision: caveated_answer
+gaps:
+- No independent evaluation is registered in this template.

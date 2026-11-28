@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this technical report and, when used, the relevant ULG software artifact."
+title: "The Library Is Not Memory: File-Native Epistemic Governance for Persistent LLM Workspaces"
+version: "1.0.1"
+type: article
+authors:
+  - family-names: "Candler"
+    given-names: "Justin"
+    affiliation: "Nous Enterprises LLC"
+    orcid: "https://orcid.org/0009-0000-8579-5495"
+date-released: "2026-11-28"
+license: "CC-BY-4.0"
+keywords:
+  - persistent LLM memory
+  - epistemic governance
+  - answer admissibility
+  - provenance
+  - file-native control plane

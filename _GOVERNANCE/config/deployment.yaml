@@ -1,0 +1,35 @@
+version: '1.0'
+canonical_namespace: /_GOVERNANCE
+bootstrap_path: /_GOVERNANCE/prompts/START_HERE.md
+path_alias_policy:
+  discover_case_variants: true
+  discover_space_underscore_variants: true
+  aliases_must_not_change_control_authority: true
+  record_resolved_path_in_audit: true
+post_install_required: true
+required_directories:
+- audit
+- config
+- docs
+- examples
+- prompts
+- schemas
+- scripts
+- state
+- tests
+required_control_files:
+- prompts/START_HERE.md
+- config/governance.yaml
+- config/routing.yaml
+- config/authority.yaml
+- config/freshness.yaml
+- config/risk.yaml
+- config/sensitivity.yaml
+empty_ledger_semantics: A ledger with zero records may be absent only when state/ledger_state.json
+  declares create_on_first_record=true.
+privacy_scan_patterns:
+- file_000000
+- 'external-gdrive:'
+- /Users/
+- /home/
+- /mnt/data/

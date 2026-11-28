@@ -1,0 +1,20 @@
+period: null
+governance_version: 0.1.0
+model_version: null
+corpus_snapshot: null
+domains: []
+metrics:
+  activation_recall: null
+  evidence_precision: null
+  admissibility_accuracy: null
+  conflict_detection_recall: null
+  stale_source_rejection_rate: null
+  independent_evidence_ratio: null
+  over_retrieval_rate: null
+  critical_gap_masking_rate: null
+  resolution_linkage_quality: null
+  belief_revision_rate: null
+  overconfidence_mass: null
+  time_to_first_correction: null
+material_failures: []
+notes: null

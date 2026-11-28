@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Cite the ULG software release when using the template and the FNEG technical report when discussing the specification or study."
+title: "Uriel Library Governance"
+type: software
+version: "0.1.1"
+authors:
+  - family-names: "Candler"
+    given-names: "Justin"
+    affiliation: "Nous Enterprises LLC"
+    orcid: "https://orcid.org/0009-0000-8579-5495"
+repository-code: "https://github.com/nousentllc/Uriel-Library-Governance"
+url: "https://github.com/nousentllc/Uriel-Library-Governance/releases/tag/ulg-v0.1.1"
+license: "MIT"
+preferred-citation:
+  type: report
+  title: "The Library Is Not Memory: File-Native Epistemic Governance for Persistent LLM Workspaces"
+  authors:
+    - family-names: "Candler"
+      given-names: "Justin"
+      affiliation: "Nous Enterprises LLC"
+      orcid: "https://orcid.org/0009-0000-8579-5495"
+  version: "1.0.1"
+  year: 2026
+  institution:
+    name: "Nous Enterprises LLC"
+  url: "https://github.com/nousentllc/Uriel-Library-Governance/releases/tag/fneg-v1.0.1"

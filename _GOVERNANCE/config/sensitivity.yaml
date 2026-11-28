@@ -1,0 +1,28 @@
+version: '1.0'
+principle: Sensitivity controls disclosure and cross-domain activation, not truth value.
+levels:
+  public:
+    cross_domain_use: allowed_when_relevant
+    public_output: allowed
+  internal:
+    cross_domain_use: minimum_necessary
+    public_output: summarize_or_disclose_only_when_user_intends
+  confidential:
+    cross_domain_use: deny_by_default
+    public_output: deny_without_explicit_user_direction
+  private:
+    cross_domain_use: deny_by_default
+    public_output: deny_without_explicit_user_direction
+  unknown:
+    cross_domain_use: minimum_necessary
+    public_output: cautious
+inheritance_rules:
+- Derivative summaries inherit the highest sensitivity of their material source inputs unless explicitly downgraded
+  by the user.
+- Moving a file between folders does not automatically change sensitivity.
+- Sensitivity never increases epistemic authority; it only constrains activation and disclosure.
+- Work/project sources should default to internal unless a stronger classification is known.
+public_output_guard:
+  check_before_external_facing_draft: true
+  strip_unnecessary_private_or_internal_identifiers: true
+  user_explicit_instruction_can_authorize_disclosure: true

@@ -1,0 +1,102 @@
+version: '1.0'
+principle: Authority is a function of source, claim type, domain, directness, and time; never a single global prestige
+  score.
+score_scale:
+  min: 0.0
+  max: 1.0
+  meaning: Policy prior for adjudication, not a universal probability of truth.
+source_classes:
+  official_primary:
+    source_self_description: 1.0
+    current_rule_or_policy: 0.98
+    historical_fact: 0.9
+    external_empirical_generalization: 0.55
+  regulator_primary:
+    current_rule_or_policy: 1.0
+    procedural_requirement: 0.98
+    market_interpretation: 0.75
+  iso_rto_primary:
+    current_tariff_market_process: 1.0
+    operational_data: 0.95
+    policy_interpretation: 0.85
+  local_government_primary:
+    local_rule_zoning_permit: 1.0
+    general_technical_claim: 0.45
+  peer_reviewed_empirical:
+    reported_empirical_result: 0.9
+    broad_generalization: 0.72
+    current_policy: 0.3
+  systematic_review:
+    state_of_literature: 0.94
+    single_study_detail: 0.7
+  meta_analysis:
+    aggregate_empirical_effect: 0.94
+    mechanistic_claim: 0.7
+  primary_preprint:
+    reported_empirical_result: 0.78
+    theoretical_argument: 0.76
+    independent_validation: 0.55
+  official_lab_primary:
+    source_self_description: 1.0
+    model_release_capability: 0.92
+    independent_validation: 0.45
+  academic_monograph:
+    theoretical_background: 0.88
+    historical_synthesis: 0.85
+    current_fast_moving_fact: 0.45
+  primary_text_critical_edition:
+    textual_reading: 0.98
+    historical_interpretation: 0.6
+  critical_commentary:
+    scholarly_interpretation: 0.8
+    primary_text_reading: 0.72
+  internal_manuscript:
+    authorial_definition: 1.0
+    internal_architecture_history: 0.95
+    theoretical_argument: 0.72
+    external_empirical_claim: 0.35
+    independent_validation: 0.0
+  user_project_primary:
+    project_internal_fact: 0.95
+    user_decision_or_instruction: 1.0
+    external_rule: 0.35
+  user_confirmed_primary:
+    user_preference_or_self_report: 1.0
+    external_fact: 0.25
+  interaction_archive:
+    observed_interaction_fact: 0.92
+    latent_trait_inference: 0.45
+  model_generated_synthesis:
+    summary_of_cited_material: 0.55
+    independent_validation: 0.0
+    external_fact_without_primary_support: 0.1
+  compiled_volume:
+    container_inventory: 0.9
+    contained_paper_claim: 0.0
+    independent_validation: 0.0
+  secondary_web:
+    current_event_report: 0.6
+    technical_primary_claim: 0.45
+  unknown:
+    default: 0.3
+  research_paper:
+    reported_empirical_result: 0.7
+    theoretical_argument: 0.68
+    state_of_literature: 0.55
+    independent_validation: 0.6
+    note: Conservative holding class when peer-review/preprint status has not yet been normalized; reclassify when
+      metadata is known.
+modifiers:
+  direct_support: 0.1
+  indirect_support: -0.1
+  superseded: -0.7
+  stale_beyond_hard_limit: -0.5
+  missing_provenance: -0.5
+  derivative_same_independence_group: -0.35
+  unresolved_material_conflict: -0.25
+  exact_scope_match: 0.05
+floors_and_caps:
+  model_generated_independent_validation_cap: 0.0
+  compiled_volume_contained_claim_cap: 0.0
+  superseded_current_claim_cap: 0.2
+  missing_provenance_high_risk_cap: 0.25

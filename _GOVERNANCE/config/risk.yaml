@@ -1,0 +1,39 @@
+version: '1.0'
+tiers:
+  low:
+    critical_requirement_threshold: 0.65
+    max_unresolved_conflict_severity: low
+    independent_validation: false
+    post_draft_validation: optional
+    abstention_bias: low
+  moderate:
+    critical_requirement_threshold: 0.75
+    max_unresolved_conflict_severity: moderate_if_disclosed
+    independent_validation: conditional
+    post_draft_validation: recommended
+    abstention_bias: balanced
+  high:
+    critical_requirement_threshold: 0.85
+    max_unresolved_conflict_severity: low_or_disclosed_nondecisive
+    independent_validation: true
+    post_draft_validation: required
+    abstention_bias: conservative
+  critical:
+    critical_requirement_threshold: 0.92
+    max_unresolved_conflict_severity: none_on_decisive_requirements
+    independent_validation: true
+    post_draft_validation: required_independent_where_possible
+    abstention_bias: strong
+elevation_triggers:
+- legal_or_regulatory_decision
+- financial_commitment
+- health_or_safety
+- public_claim_with_reputational_cost
+- active_project_land_or_permitting_decision
+- irreversible_action
+- user_explicitly_requests_high_rigor
+deescalation_triggers:
+- creative_writing
+- low_stakes_brainstorm
+- simple_definition
+- direct_transform_of_user_supplied_text

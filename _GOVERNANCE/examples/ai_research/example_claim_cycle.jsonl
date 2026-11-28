@@ -1,0 +1,3 @@
+{"event": "claim_created", "claim_id": "EX-001", "confidence": 0.55, "time": "2026-08-31", "evidence": ["example:canonical_paper"]}
+{"event": "conflict_detected", "claim_id": "EX-001", "conflict_id": "CON-001", "time": "2026-08-31"}
+{"event": "belief_revised", "claim_id": "EX-001", "old": 0.55, "new": 0.35, "time": "2026-08-31", "trigger": "admitted_contradictory_evidence"}

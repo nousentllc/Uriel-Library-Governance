@@ -1,0 +1,54 @@
+version: '1.0'
+principle: Freshness is claim-sensitive. Historical truth may be temporally stable while policy, markets, software,
+  and active projects can expire quickly.
+profiles:
+  general:
+    soft_review_days: 180
+    hard_external_check_days: 365
+    current_query_requires_live_check: true
+  ai_research_current:
+    soft_review_days: 30
+    hard_external_check_days: 90
+    latest_query_requires_live_check: true
+    release_or_benchmark_claim_requires_primary_current_source: true
+  grid_regulatory_current:
+    soft_review_days: 7
+    hard_external_check_days: 30
+    latest_query_requires_live_check: true
+    tariff_rule_queue_or_market_process_requires_live_primary_check: true
+  active_project:
+    soft_review_days: 14
+    hard_external_check_days: 30
+    latest_query_requires_live_check: true
+    supersession_priority: newest_approved_project_artifact
+  historical_scholarship:
+    soft_review_days: 1825
+    hard_external_check_days: 3650
+    latest_query_requires_live_check: false
+    edition_or_new_scholarship_query_requires_check: true
+  scientific_moderate:
+    soft_review_days: 180
+    hard_external_check_days: 730
+    latest_query_requires_live_check: true
+  theoretical_research:
+    soft_review_days: 365
+    hard_external_check_days: 1825
+    latest_query_requires_live_check: true
+    external_empirical_support_requires_live_check: true
+  longitudinal_state:
+    soft_review_days: 90
+    hard_external_check_days: 365
+    latest_query_requires_live_check: false
+    state_claims_require_time_anchor: true
+statuses:
+- current
+- review_due
+- stale
+- superseded
+- timeless_for_claim
+- unknown
+rules:
+- A source may be old but still current for an authorial definition or historical primary text.
+- A newly uploaded source may still be substantively stale if it describes an outdated external state.
+- Currentness is determined by the claim date/domain, not upload timestamp alone.
+- Supersession overrides simple recency when an authoritative replacement is known.

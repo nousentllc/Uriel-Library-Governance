@@ -1,0 +1,48 @@
+{
+  "snapshot_at": null,
+  "template": true,
+  "folders": [
+    {
+      "name": "AI Research",
+      "path": "/Research/AI",
+      "library_folder_id": null,
+      "domain": "ai_research",
+      "observed_status": "template"
+    },
+    {
+      "name": "Energy and Regulation",
+      "path": "/Research/Energy",
+      "library_folder_id": null,
+      "domain": "energy_and_regulation",
+      "observed_status": "template"
+    },
+    {
+      "name": "Historical Research",
+      "path": "/Research/Historical",
+      "library_folder_id": null,
+      "domain": "historical_and_textual",
+      "observed_status": "template"
+    },
+    {
+      "name": "Science and Behavior",
+      "path": "/Research/Science",
+      "library_folder_id": null,
+      "domain": "science_and_behavior",
+      "observed_status": "template"
+    },
+    {
+      "name": "Human-AI Research",
+      "path": "/Research/Human-AI",
+      "library_folder_id": null,
+      "domain": "longitudinal_user_ai",
+      "observed_status": "template"
+    },
+    {
+      "name": "Active Projects",
+      "path": "/Projects/Active",
+      "library_folder_id": null,
+      "domain": "active_project",
+      "observed_status": "template"
+    }
+  ]
+}

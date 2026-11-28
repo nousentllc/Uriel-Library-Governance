@@ -1,0 +1,123 @@
+version: '1.1'
+default_route:
+  folders: []
+  freshness_profile: general
+  risk_floor: low
+  external_verification: conditional
+  notes: Use persistent corpus retrieval only when it materially improves the task.
+domains:
+  ai_research:
+    folders:
+    - /Research/AI
+    keywords:
+    - LLM
+    - transformer
+    - memory
+    - RAG
+    - agents
+    - interpretability
+    - AI architecture
+    freshness_profile: ai_research_current
+    risk_floor: moderate
+    external_verification: required_for_latest_or_current_claims
+    preferred_source_types:
+    - peer_reviewed_empirical
+    - official_lab_primary
+    - primary_preprint
+    - academic_monograph
+    notes: Canonicalize individual works before independent-evidence counting.
+  energy_and_regulation:
+    folders:
+    - /Research/Energy
+    - /Projects/Active
+    keywords:
+    - energy
+    - grid
+    - regulator
+    - tariff
+    - interconnection
+    - permitting
+    - zoning
+    freshness_profile: regulatory_current
+    risk_floor: high
+    external_verification: required_for_current_policy_market_tariff_or_permitting_claims
+    preferred_source_types:
+    - official_primary
+    - regulator_primary
+    - local_government_primary
+    - peer_reviewed_empirical
+  historical_and_textual:
+    folders:
+    - /Research/Historical
+    keywords:
+    - history
+    - primary text
+    - critical edition
+    - textual criticism
+    freshness_profile: historical_scholarship
+    risk_floor: moderate
+    external_verification: conditional_for_new_scholarship_or_edition_status
+    preferred_source_types:
+    - primary_text_critical_edition
+    - peer_reviewed_scholarship
+    - academic_monograph
+    - critical_commentary
+  science_and_behavior:
+    folders:
+    - /Research/Science
+    keywords:
+    - psychology
+    - neuroscience
+    - cognition
+    - behavior
+    - health
+    - scientific evidence
+    freshness_profile: scientific_moderate
+    risk_floor: moderate
+    external_verification: required_for_current_consensus_or_health_implications
+    preferred_source_types:
+    - systematic_review
+    - meta_analysis
+    - peer_reviewed_empirical
+    - academic_monograph
+  active_project:
+    folders:
+    - /Projects/Active
+    keywords:
+    - project
+    - decision
+    - contract
+    - memo
+    - revision
+    - approved
+    - superseded
+    freshness_profile: active_project
+    risk_floor: high
+    sensitivity_default: internal
+    external_verification: required_for_current_external_requirements
+    preferred_source_types:
+    - user_project_primary
+    - official_primary
+    - regulator_primary
+  longitudinal_user_ai:
+    folders:
+    - /Research/Human-AI
+    keywords:
+    - longitudinal
+    - human-AI
+    - user model
+    - behavioral telemetry
+    - persistent scaffold
+    freshness_profile: longitudinal_state
+    risk_floor: moderate
+    external_verification: conditional
+    preferred_source_types:
+    - user_confirmed_primary
+    - interaction_archive
+    - internal_manuscript
+    - peer_reviewed_methodology
+multi_domain_policy:
+  allow_multiple_routes: true
+  start_with_narrowest_highest_specificity_route: true
+  merge_only_after_source_typing: true
+  preserve_domain_specific_authority: true

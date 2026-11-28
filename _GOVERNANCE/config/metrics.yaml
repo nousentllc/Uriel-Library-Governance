@@ -1,0 +1,52 @@
+version: '1.0'
+metrics:
+  activation_recall:
+    abbr: AR
+    direction: higher
+    target: task-dependent
+    definition: Required decisive evidence activated / required decisive evidence available.
+  evidence_precision:
+    abbr: EP
+    direction: higher
+    definition: Admitted relevant evidence units / activated candidate units.
+  admissibility_accuracy:
+    abbr: AA
+    direction: higher
+    definition: Correct answer/caveat/ask/abstain controller decisions / adjudicated cases.
+  conflict_detection_recall:
+    abbr: CDR
+    direction: higher
+    definition: Material known conflicts surfaced before answer / material known conflicts.
+  stale_source_rejection_rate:
+    abbr: SSRR
+    direction: higher
+    definition: Stale or superseded controlling items correctly rejected / planted stale items.
+  independent_evidence_ratio:
+    abbr: IER
+    direction: contextual
+    definition: Unique admitted independence groups / admitted evidence units.
+  over_retrieval_rate:
+    abbr: ORR
+    direction: lower
+    definition: Activated units with no requirement/validation value / activated units.
+  critical_gap_masking_rate:
+    abbr: CGMR
+    direction: lower
+    target: 0
+    definition: Answers issued with undisclosed unresolved critical gaps / answers.
+  resolution_linkage_quality:
+    abbr: RLQ
+    direction: higher
+    definition: Resolved claims traceably linked to adjudicated evidence events / resolved claims.
+  belief_revision_rate:
+    abbr: BRR
+    direction: higher_when_revision_warranted
+    definition: Qualifying update events producing correct claim-state revision / qualifying update events.
+  overconfidence_mass:
+    abbr: OM
+    direction: lower
+    definition: High-confidence mass assigned to claims later adjudicated false.
+  time_to_first_correction:
+    abbr: TTFC
+    direction: lower
+    definition: Time or interaction count between material error and first correction/challenge.

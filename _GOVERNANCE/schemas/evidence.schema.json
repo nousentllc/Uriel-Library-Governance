@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "uri://schemas/evidence.schema.json",
+  "title": "Evidence Unit",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "evidence_id",
+    "claim",
+    "source_id",
+    "support_type",
+    "independence_group",
+    "admissibility"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string"
+    },
+    "claim": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_span": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "time_metadata": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reliability": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "support_type": {
+      "enum": [
+        "direct_support",
+        "indirect_support",
+        "contradiction",
+        "context_only",
+        "methodological",
+        "definition",
+        "inadmissible"
+      ]
+    },
+    "independence_group": {
+      "type": "string"
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "admissibility": {
+      "type": "object",
+      "required": [
+        "status",
+        "reasons"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "admitted",
+            "rejected",
+            "conditional",
+            "pending"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

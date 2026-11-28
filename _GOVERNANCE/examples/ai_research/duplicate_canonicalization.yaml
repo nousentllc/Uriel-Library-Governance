@@ -1,0 +1,15 @@
+canonical_work: example:canonical_paper
+representations:
+- source_id: example:canonical_paper
+  independence_group: work:example_canonical
+  role: canonical
+- source_id: example:compiled_copy
+  independence_group: container:example_compilation
+  role: container_locator
+- source_id: example:generated_summary
+  independence_group: work:example_canonical
+  role: derivative
+retrieved_representation_count: 3
+independent_evidence_count: 1
+rule: Count the authority-bearing canonical origin once; retain all representations
+  for provenance.

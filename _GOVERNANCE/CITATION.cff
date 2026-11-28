@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this package, cite the software artifact and the accompanying technical report."
+title: "Uriel Library Governance"
+version: "0.1.1"
+type: software
+authors:
+  - family-names: "Candler"
+    given-names: "Justin"
+    affiliation: "Nous Enterprises LLC"
+date-released: "2026-08-31"
+license: "MIT"
+abstract: "A sanitized file-native governance template for routing, adjudicating, and updating persistent LLM Library evidence."
+keywords:
+  - persistent LLM memory
+  - epistemic governance
+  - answer admissibility
+  - provenance
+  - file-native control plane

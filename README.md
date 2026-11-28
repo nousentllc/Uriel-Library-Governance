@@ -32,6 +32,6 @@ See the [implementation guide](_GOVERNANCE/docs/IMPLEMENTATION_GUIDE.md), [repro
 
 ## Citation and rights
 
-Cite the [software](CITATION.cff) when using the template and the [technical report](fneg/CITATION.cff) when discussing the specification or study. The [November 27 Nous editorial edition](https://doi.org/10.5281/zenodo.24575397) is an earlier FNEG deposit with its own file manifest.
+Cite the [published FNEG technical report](https://doi.org/10.5281/zenodo.24575397) for the specification or study. The [FNEG GitHub release](https://github.com/nousentllc/Uriel-Library-Governance/releases/tag/fneg-v1.0.1) holds the expanded six-file archival package. Use the [ULG v0.1.1 tag](https://github.com/nousentllc/Uriel-Library-Governance/releases/tag/ulg-v0.1.1) to identify the software template. See the [citation metadata](CITATION.cff).
 
 ULG code, schemas, and executable configuration are MIT licensed. The manuscript, original figures, and author-owned explanatory material are CC BY 4.0. The release archives carry the applicable data and third-party notices. See [license scope](LICENSE.md).

@@ -23,4 +23,5 @@ preferred-citation:
   year: 2026
   institution:
     name: "Nous Enterprises LLC"
-  url: "https://github.com/nousentllc/Uriel-Library-Governance/releases/tag/fneg-v1.0.1"
+  doi: "10.5281/zenodo.24575397"
+  url: "https://zenodo.org/records/24575397"
